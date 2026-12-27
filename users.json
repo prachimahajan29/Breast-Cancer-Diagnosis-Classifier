@@ -1,0 +1,18 @@
+{
+  "demo@example.com": {
+    "name": "Demo User",
+    "email": "demo@example.com",
+    "salt": "8ba63c2eedc51059b4bf9d15d0e82608",
+    "password_hash": "8a74607f6110cf67fdf41a3c87b2b0c75ec2a24356453521bab4e117debf8605",
+    "is_demo": true,
+    "created_at": "2026-12-26 18:25"
+  },
+  "pm4270965@gmail.com": {
+    "name": "Prachi Mahajan",
+    "email": "pm4270965@gmail.com",
+    "salt": "70d78eabe31dee05e08a32d53c353661",
+    "password_hash": "a70c3bd8533286f2320e54435cadf4af80b715ef900636b80a947ab98fb00599",
+    "is_demo": false,
+    "created_at": "2026-12-26 18:34"
+  }
+}

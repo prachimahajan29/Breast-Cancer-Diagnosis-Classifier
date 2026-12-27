@@ -1,0 +1,20 @@
+[
+  "tests/test_auth.py::test_demo_user_seeded_without_plaintext_password",
+  "tests/test_auth.py::test_registration_and_history_isolation",
+  "tests/test_history_and_pdf.py::test_generate_prediction_pdf_with_shap",
+  "tests/test_history_and_pdf.py::test_history_crud_and_summary",
+  "tests/test_history_and_pdf.py::test_history_privacy_isolation_and_crud",
+  "tests/test_model.py::test_evaluation_metrics_match_real_model",
+  "tests/test_model.py::test_model_pipeline_structure_and_performance",
+  "tests/test_model.py::test_saved_artifacts_exist",
+  "tests/test_model.py::test_shap_artifacts_integrity",
+  "tests/test_prediction.py::test_prediction_benign_case_with_shap",
+  "tests/test_prediction.py::test_prediction_malignant_case_with_array_input",
+  "tests/test_prediction.py::test_prediction_rejects_invalid_inputs",
+  "tests/test_preprocessing.py::test_clean_features_drops_id_and_duplicates",
+  "tests/test_preprocessing.py::test_inspect_dataset_counts",
+  "tests/test_preprocessing.py::test_load_dataset_structure_and_labels",
+  "tests/test_preprocessing.py::test_pipeline_prevents_leakage_and_fits",
+  "tests/test_preprocessing.py::test_stratified_split_preserves_ratio",
+  "tests/test_preprocessing.py::test_validate_features_accepts_valid_and_rejects_invalid"
+]
